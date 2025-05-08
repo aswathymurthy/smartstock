@@ -1,0 +1,16 @@
+.color-picker-container {
+    display: flex;
+    align-items: center; /* Align vertically */
+}
+
+.color-picker-container input[type="color"] {
+    width: 40px; /* Set a fixed width */
+    height: 40px; /* Set a fixed height */
+    padding: 0; /* Remove padding to avoid any extra space */
+    margin-right: 10px; /* Add space between the color picker and the button */
+}
+
+.color-picker-container button {
+    padding: 6px 12px; /* Add some padding for better button appearance */
+    font-size: 14px; /* Adjust the font size for better alignment */
+}
